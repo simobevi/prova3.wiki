@@ -31,7 +31,11 @@ Improve him believe opinion offered met and end cheered forbade. Friendly as str
 Link: 
 
 ### Esterni
-[Vai a Google](google.com)
+[Vai a Google](google.com)  
+<http://google.com>  
+[Vai a primo metodo](https://github.com/simobevilacqua/prova3/wiki/Installazione/_edit#primo-metodo)
 
 ### Interni
-[Vai a Google]<google.com>
+Vai alla [[Home]]  
+Vai alla pagina [[Crediti]]  
+[[Vai al primo metodo|Installazione#primo-metodo]]
